@@ -1,3 +1,10 @@
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body {overflow-x:hidden;
+}
 /* ─── RESET & ROOT ─────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; font-size: 16px; }
@@ -706,7 +713,7 @@ input, select, textarea, button { font-family: var(--font-ui); }
   grid-template-columns: repeat(4, 1fr);
   gap: 2rem;
   margin-bottom: 6rem;
-}
+} 
 .step-card {
   padding: 2.5rem 1.5rem;
   border: 1px solid var(--border);
